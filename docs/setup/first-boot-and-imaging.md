@@ -59,7 +59,7 @@ These are the alpha tools. Check the current **'Imaging your Systemcore'** page 
 <details>
 <summary>📺 Watch the imaging steps</summary>
 
-**[Systemcore Flash Tutorial (60 s, official)](https://player.vimeo.com/video/1095423117)** (Vimeo). Shows flash-mode imaging step by step. Newer images can also be updated from the web dashboard at `robot.local`.
+**[Systemcore Flash Tutorial (60 s, official)](https://player.vimeo.com/video/1095423117)** (Vimeo). Shows flash-mode imaging step by step. Newer images can also be updated from the web dashboard at `robot.local` (see [below](#updating-an-already-imaged-systemcore-from-the-web-dashboard)).
 
 </details>
 
@@ -97,3 +97,59 @@ In VS Code, create a **WPILib 2027 project** with the correct team number, then 
 ✅ If all three match, your Systemcore is ready. Next: [Connecting and networking](/setup/connecting-and-networking) or the [Kraken X60 bench test](/kraken-test/).
 
 If something is wrong, see [Troubleshooting](/troubleshooting).
+
+## Updating an already-imaged Systemcore from the web dashboard
+
+Newer images can be updated from the web dashboard at `robot.local` with a `.llupdate` file, without flash mode. The steps below are adapted from the WPILib [Imaging your Systemcore](https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html) page.
+
+:::caution Minimum version
+
+If the current image on your Systemcore is **below alpha/beta version 11**, use flash mode with the Limelight Hardware Manager instead ([SystemcoreTesting flash-mode instructions](https://github.com/wpilibsuite/SystemcoreTesting/blob/main/README.md#flash-mode)).
+
+:::
+
+### 1. Download the update file
+
+Go to the [Systemcore releases page](https://github.com/LimelightVision/systemcore-os-public/releases/latest), open **Assets** and download the `.llupdate` file.
+
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/web-ui/llupdate.png').default} alt="Systemcore release page with the .llupdate download highlighted" />
+  <figcaption>The Systemcore release page. The <code>.llupdate</code> asset is highlighted. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
+:::note Alpha or beta unit?
+
+Download the update for your unit. An **unlabelled** Systemcore is an alpha unit; otherwise download the beta `.llupdate`.
+
+:::
+
+### 2. Connect
+
+Connect to the Systemcore over Wi-Fi or USB and open the home page at `robot.local`.
+
+### 3. Open the configure and update tab
+
+Click the **settings** (gear) icon in the left bar.
+
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/web-ui/configuretab.png').default} alt="Systemcore web dashboard home page with the settings tab highlighted" />
+  <figcaption>The Systemcore web dashboard home page. The settings tab is highlighted. The top bar shows battery voltage, CPU, RAM and temperature. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
+### 4. Flash the update
+
+Scroll to **OS Update (.llupdate)**, click **Select File**, choose the file you downloaded, then click **Flash Update**. It takes a few minutes. The checkboxes choose which settings, robot code and vision data are kept.
+
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/web-ui/findos.png').default} alt="OS Update section of the Systemcore configuration page" />
+  <figcaption>The OS Update section, with the retain options and the active OS release. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
+### 5. Confirm it finished
+
+Over USB you see a success message when it finishes. Over Wi-Fi, reconnect after the Systemcore reboots (the last step) and refresh the page.
+
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/web-ui/rebootfinished.png').default} alt="Finished OS update with every step checked" />
+  <figcaption>A finished OS update: every step has a check mark. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
