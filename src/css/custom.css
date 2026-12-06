@@ -1,0 +1,36 @@
+/* Systemcore Setup Guide theme: clean, technical, in the spirit of the AdvantageKit / AdvantageScope docs. */
+:root {
+  --ifm-color-primary: #1f6feb;
+  --ifm-color-primary-dark: #1663d6;
+  --ifm-color-primary-darker: #145dca;
+  --ifm-color-primary-darkest: #104ca6;
+  --ifm-color-primary-light: #3a80ee;
+  --ifm-color-primary-lighter: #4889ef;
+  --ifm-color-primary-lightest: #70a3f3;
+  --ifm-code-font-size: 92%;
+  --ifm-table-cell-padding: 0.55rem 0.8rem;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #58a6ff;
+  --ifm-color-primary-dark: #3b96ff;
+  --ifm-color-primary-darker: #2c8eff;
+  --ifm-color-primary-darkest: #0075fd;
+  --ifm-color-primary-light: #75b6ff;
+  --ifm-color-primary-lighter: #84beff;
+  --ifm-color-primary-lightest: #b0d4ff;
+  --ifm-background-color: #0d1117;
+  --ifm-background-surface-color: #161b22;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+.markdown table { display: table; width: 100%; font-size: 0.92rem; }
+.markdown table th { text-align: left; }
+.markdown img { border-radius: 6px; }
+
+figure.doc-figure { margin: 1.5rem 0; text-align: center; }
+figure.doc-figure img { max-width: 100%; box-shadow: 0 1px 6px rgba(0,0,0,0.15); }
+figure.doc-figure figcaption { font-size: 0.88rem; color: var(--ifm-color-emphasis-700); margin-top: 0.5rem; }
+
+.video-list li { margin-bottom: 0.4rem; }

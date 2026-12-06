@@ -1,0 +1,48 @@
+---
+sidebar_position: 2
+title: Front-Panel Ports
+description: Every Systemcore port, its function and its connector.
+---
+
+# Front-Panel Ports
+
+| Port | Qty | Function | Connector |
+| --- | --- | --- | --- |
+| **POWER** | 1 | 5 to 26 V input; 18 AWG ferruled | Weidmuller 1825640000 (2-pos screw terminal) |
+| **BRIDGE** | 1 | Power plus CAN over one cable; designed only for Motioncore | Molex Micro-Fit+ 206832-0401 |
+| **CAN BUS 0-4** | 5 | Independent CAN FD buses; H yellow / L green; 120 ohm built in | Weidmuller 1825640000 (22 AWG ferruled) |
+| **LINK** | 1 | USB-C device port (USB 2.0, data only). Attached at boot = flash mode | USB-C |
+| **USB 0-3** | 4 | USB 3.0 host: cameras, flash drives, expansion | USB Type-A |
+| **Ethernet** | 1 | Gigabit; FRC radio and programming | RJ45 |
+| **SMART I/O 0-5** | 6 | Digital, PWM, analog-in, addressable LED\*, quadrature\* | Molex SL 171971-0003 (3-pin) |
+| **I2C 0-1** | 2 | 100 kHz default, 400 kHz fast mode; 3.3 V supply | Molex SL 171971-0004 (4-pin) |
+| **RSL** | 1 | Robot Signal Light output, 10 V, 100 mA max | Molex SL 171971-0002 (2-pin) |
+| **M.2 (underside)** | 1 | PCIe 2.0 x1, A+E key, 30 mm modules; cover must be installed | M.2 A+E |
+
+<small>\* In progress or subject to change in the source specification.</small>
+
+:::warning LINK at boot means flash mode
+
+If a USB-C device is attached to **LINK** when the Systemcore powers up, it enters **flash mode**. Leave LINK unplugged at boot unless you intend to flash. See [First boot and imaging](/setup/first-boot-and-imaging).
+
+:::
+
+:::warning BRIDGE is for Motioncore only
+
+The BRIDGE port carries power plus CAN over one cable and is designed only for Motioncore. Do not use it for anything else.
+
+:::
+
+:::note M.2 cover
+
+The M.2 slot is on the underside. The Systemcore must run with the **M.2 cover installed**, and the cover must be refitted after installing a module.
+
+:::
+
+:::note Alpha units
+
+Alpha units have no port labels. Use the table above and [Figure 1](/) to identify ports.
+
+:::
+
+Mating connector part numbers are in [Wiring → Mating connectors](/setup/wiring#mating-connectors).
