@@ -17,7 +17,7 @@ description: What is not final, and what to verify before relying on this guide.
 - **roboRIO values** are published reference figures, not part of the Limelight spec.
 - **Defaults** (IP addresses, credentials, imaging tool) may change in the release image.
 - **Vendor support.** Check CTRE, REV and others per device for 2027; third-party CAN control is not provided by WPILib itself.
-- **Images.** Figures in this guide are schematic drawings built from the specification data. The official product photo is on the WPILib Systemcore Introduction page.
+- **Images.** The block diagram, software stack, capacity chart and Kraken bench wiring figures are schematic drawings built from the specification data. The Systemcore front-panel image, web dashboard screenshots and component photos come from the WPILib documentation (CC BY 4.0); see [Image credits](/reference/image-credits).
 - **Videos and slides.** The Systemcore Crash Course Workshop slides could not be read as text (Google Slides needs JavaScript), and one video returned only its description. Their content is not summarized here; review them directly.
 
 :::tip Video

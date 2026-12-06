@@ -6,6 +6,11 @@ description: Executive summary of the Systemcore controller, the six things that
 
 # What is Systemcore?
 
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/systemcore.png').default} alt="Official render of the Limelight Systemcore" />
+  <figcaption>The Limelight Systemcore. Image: <a href="https://docs.wpilib.org/en/latest/docs/controls-overviews/control-system-hardware.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
 The Systemcore is the Limelight-built robot controller used in FRC from the 2027 season. WPILib describes it as a controller **powered by a Raspberry Pi Compute Module 5 (CM5)** that **uses a Raspberry Pi RP2350 for reconfigurable I/O**.
 
 It replaces the NI roboRIO's Zynq (CPU plus FPGA) design with a much faster general-purpose Linux computer plus a small dedicated real-time I/O microcontroller. Per WPILib, it includes built-in ports for CAN, I2C, USB, Ethernet and reconfigurable I/O for PWM, digital and analog inputs, plus LEDs, a display and an onboard IMU.

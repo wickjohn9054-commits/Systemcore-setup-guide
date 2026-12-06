@@ -6,6 +6,11 @@ description: Every Systemcore port, its function and its connector.
 
 # Front-Panel Ports
 
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/systemcore.png').default} alt="Systemcore front panel with every port labelled" />
+  <figcaption>Front panel with port labels: POWER, BRIDGE, LINK, CAN BUS 0-4, Ethernet, USB 0-3, I2C 0-1, SMART I/O 0-5 and RSL. Image: <a href="https://docs.wpilib.org/en/latest/docs/controls-overviews/control-system-hardware.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
 | Port | Qty | Function | Connector |
 | --- | --- | --- | --- |
 | **POWER** | 1 | 5 to 26 V input; 18 AWG ferruled | Weidmuller 1825640000 (2-pos screw terminal) |
@@ -41,7 +46,7 @@ The M.2 slot is on the underside. The Systemcore must run with the **M.2 cover i
 
 :::note Alpha units
 
-Alpha units have no port labels. Use the table above and [Figure 1](/) to identify ports.
+Alpha units have no port labels. Use the table and the labelled image above to identify ports.
 
 :::
 

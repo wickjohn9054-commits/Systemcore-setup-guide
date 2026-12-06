@@ -12,8 +12,8 @@ import Link from '@docusaurus/Link';
 **A research and implementation guide for new team members.** The Systemcore is the Limelight-built robot controller used in FRC from the 2027 season. This guide takes you from "what is it?" to an imaged controller running your first robot code and spinning a Kraken X60 on the bench.
 
 <figure className="doc-figure">
-  <img src={require('@site/static/img/figures/front-panel.png').default} alt="Systemcore front panel and indicators" />
-  <figcaption><b>Figure 1.</b> Systemcore front panel and indicators (schematic drawing built from the specification data, not a photograph).</figcaption>
+  <img src={require('@site/static/img/official/systemcore.png').default} alt="Official render of the Limelight Systemcore front panel" />
+  <figcaption><b>Figure 1.</b> The Limelight Systemcore front panel, ports and indicators. Image: <a href="https://docs.wpilib.org/en/latest/docs/controls-overviews/control-system-hardware.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
 :::warning Alpha hardware and software
