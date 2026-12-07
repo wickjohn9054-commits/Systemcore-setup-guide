@@ -15,6 +15,23 @@ The Systemcore is the Limelight-built robot controller used in FRC from the 2027
 
 It replaces the NI roboRIO's Zynq (CPU plus FPGA) design with a much faster general-purpose Linux computer plus a small dedicated real-time I/O microcontroller. Per WPILib, it includes built-in ports for CAN, I2C, USB, Ethernet and reconfigurable I/O for PWM, digital and analog inputs, plus LEDs, a display and an onboard IMU.
 
+## Photos of the real unit
+
+<div className="row">
+  <div className="col col--6 margin-bottom--md">
+    <figure className="doc-figure" style={{margin:0}}>
+      <img src="https://ik.imagekit.io/llimi/controlsystem/tophousingcrop" alt="Photo of an alpha Systemcore top housing" />
+      <figcaption><b>Alpha Systemcore.</b> Alpha units have no port labels. Photo: Limelight, from the <a href="https://github.com/wpilibsuite/SystemcoreTesting">SystemcoreTesting</a> page.</figcaption>
+    </figure>
+  </div>
+  <div className="col col--6 margin-bottom--md">
+    <figure className="doc-figure" style={{margin:0}}>
+      <img src="https://github.com/user-attachments/assets/82149596-f0b2-470d-be5e-3c5dd2cd9cc0" alt="Photo of a beta Systemcore" />
+      <figcaption><b>Beta Systemcore.</b> Photo: Limelight, from the <a href="https://github.com/wpilibsuite/SystemcoreTesting">SystemcoreTesting</a> page.</figcaption>
+    </figure>
+  </div>
+</div>
+
 ## Six things that matter most
 
 1. **A real computer, not just a controller.** Quad-core 2.4 GHz Cortex-A76, 4 GB RAM and 16 GB eMMC running LIMELIGHT OS (Linux 6.6, PREEMPT_RT), with Wi-Fi, Bluetooth 5.0, four USB 3.0 ports and gigabit Ethernet.

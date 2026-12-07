@@ -48,6 +48,11 @@ The M.2 slot is on the underside. The Systemcore must run with the **M.2 cover i
 
 Alpha units have no port labels. Use the table and the labelled image above to identify ports.
 
+<figure className="doc-figure">
+  <img src="https://ik.imagekit.io/llimi/controlsystem/scunboxing.png" alt="Unboxed alpha Systemcore without port labels" />
+  <figcaption>An unboxed alpha Systemcore, without port labels. Photo: Limelight, from the <a href="https://github.com/wpilibsuite/SystemcoreTesting">SystemcoreTesting</a> page.</figcaption>
+</figure>
+
 :::
 
 Mating connector part numbers are in [Wiring → Mating connectors](/setup/wiring#mating-connectors).
