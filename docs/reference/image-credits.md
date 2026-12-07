@@ -10,7 +10,6 @@ description: Where every image on this site comes from and how it is licensed.
 | --- | --- | --- |
 | Systemcore front panel (official render) | [Introduction](/), [What is Systemcore?](/getting-started/what-is-systemcore), [Ports](/hardware/ports) | [WPILib documentation: Hardware Component Overview](https://docs.wpilib.org/en/latest/docs/controls-overviews/control-system-hardware.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Systemcore web dashboard and release page screenshots | [First boot and imaging](/setup/first-boot-and-imaging#updating-an-already-imaged-systemcore-from-the-web-dashboard) | [WPILib documentation: Imaging your Systemcore](https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Control system component photos (PDH, PDP, PDP 2.0, AMPD, VH-109, battery, RSLs, TalonFX, Servo Hub) | [Bill of materials](/setup/bill-of-materials#what-the-parts-look-like) | [WPILib documentation: Hardware Component Overview](https://docs.wpilib.org/en/latest/docs/controls-overviews/control-system-hardware.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Slides 16, 17, 18, 19, 33, 35, 38 | Throughout | [FIRST Wisconsin Systemcore Preview](/reference/wisconsin-preview), presented by Sam Freund, created by Chris Gerth and Cole Hunt |
 | Block diagram, software stack, capacity chart, Kraken bench wiring | Hardware, Kraken test | Schematic drawings made for this guide from the specification data |
 
