@@ -10,6 +10,8 @@ description: Where every image on this site comes from and how it is licensed.
 | --- | --- | --- |
 | Systemcore front panel (official render) | [Introduction](/), [What is Systemcore?](/getting-started/what-is-systemcore), [Ports](/hardware/ports) | [WPILib documentation: Hardware Component Overview](https://docs.wpilib.org/en/latest/docs/controls-overviews/control-system-hardware.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Systemcore web dashboard and release page screenshots | [First boot and imaging](/setup/first-boot-and-imaging#updating-an-already-imaged-systemcore-from-the-web-dashboard) | [WPILib documentation: Imaging your Systemcore](https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Alpha and beta Systemcore photos | [What is Systemcore?](/getting-started/what-is-systemcore#photos-of-the-real-unit) | Limelight, via the [wpilibsuite/SystemcoreTesting](https://github.com/wpilibsuite/SystemcoreTesting) page. No reuse license is published; shown by link from Limelight's own servers, with credit |
+| Unboxed alpha Systemcore photo | [Ports](/hardware/ports) | Limelight, via the [wpilibsuite/SystemcoreTesting](https://github.com/wpilibsuite/SystemcoreTesting) page. Shown by link, with credit |
 | Slides 16, 17, 18, 19, 33, 35, 38 | Throughout | [FIRST Wisconsin Systemcore Preview](/reference/wisconsin-preview), presented by Sam Freund, created by Chris Gerth and Cole Hunt |
 | Block diagram, software stack, capacity chart, Kraken bench wiring | Hardware, Kraken test | Schematic drawings made for this guide from the specification data |
 
@@ -17,6 +19,6 @@ The WPILib documentation is © FIRST and other WPILib Contributors, licensed und
 
 :::note Limelight images
 
-Limelight's own product photos and spec drawings are not included because their reuse terms are not published. See the [Limelight Systemcore specification](https://downloads.limelightvision.io) for those.
+Limelight publishes no reuse terms for its photos. They are loaded straight from Limelight's own image host (not copied into this repository) and credited. If Limelight asks, they will be removed.
 
 :::
