@@ -13,7 +13,8 @@ description: Terms used throughout the Systemcore guide.
 | **CM5** | Raspberry Pi Compute Module 5: the Systemcore's host processor that runs Linux and robot code. |
 | **I2C / SPI** | Short-range sensor buses. I2C is supported (two ports); the SPI API is removed in 2027. |
 | **IMU** | Inertial measurement unit: gyroscope and accelerometer. Systemcore has a 400 Hz onboard IMU with fused yaw. |
-| **LINK** | The Systemcore's USB-C device port. A device attached at boot puts the Systemcore in flash mode. |
+| **CONF** | Config button on beta / production units, left of PWR/BRIDGE. Held at power-up with USB-C connected, it enters flash mode. |
+| **LINK** | The Systemcore's USB-C device port, used for flashing. On alpha units a device attached at boot enters flash mode. |
 | **NetworkTables 4** | The publish/subscribe data system used by dashboards. NT3 is no longer supported. |
 | **OpMode** | In 2027, one selectable robot mode (an autonomous routine, a teleop configuration or a utility) implemented as its own class. |
 | **Phoenix Tuner X** | CTR Electronics' PC app to update firmware, set CAN IDs, configure and test CTRE devices such as the Kraken X60. |

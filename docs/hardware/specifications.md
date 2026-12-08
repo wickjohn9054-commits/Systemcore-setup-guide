@@ -72,7 +72,7 @@ See [Smart I/O and I2C](/hardware/smart-io-and-i2c) for the full table and wirin
 | **Ethernet** | 1 Gbps max with autonegotiation; ESD +/- 30 kV |
 | **PCIe M.2** | A+E key, 30 mm modules; PCIe 2.0; 3 A VOUT; must run with M.2 cover installed |
 | **RSL** | 10 V nominal, 100 mA max (Molex SL 171971-0002) |
-| **LINK (USB-C)** | USB 2.0 High-Speed, data only. If a device is attached at boot, the Systemcore enters flash mode |
+| **LINK (USB-C)** | USB 2.0 High-Speed, data only. Alpha: a device attached at boot enters flash mode. Beta / production: hold CONF at power-up |
 | **IMU** | 400 Hz quaternion, fused robot yaw, 3-axis accel (+/- 4 to 32 g), 3-axis gyro (+/- 125 to 4000 dps) |
 | **OLED display** | 128 x 64 monochrome, 0.96 in. Shows IP, faults, team number, version numbers\* |
 | **PWR LED** | Solid green = normal; off = no power or reverse polarity |

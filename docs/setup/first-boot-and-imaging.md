@@ -25,13 +25,24 @@ Wire power, radio and RSL per the FRC wiring guide. **Install the M.2 cover.** F
 
 ## Step 2: Enter flash mode
 
-Attach a USB-C cable from your computer to **LINK** **before** applying power. The Systemcore boots into flash mode.
+How you enter flash mode depends on your unit. Unlabelled units are alpha; units with printed port labels and a **CONF** button are beta / production.
 
-:::warning Order matters
+<Tabs groupId="unit">
+  <TabItem value="beta" label="Beta / production (CONF button)" default>
 
-USB-C attached at power-up = flash mode. If you plug in USB-C after power-up, the Systemcore boots normally.
+1. Connect a USB-C cable from your computer to **LINK**.
+2. **Hold the CONF button** (left of PWR/BRIDGE).
+3. Apply power while still holding CONF. The Systemcore boots into flash mode.
 
-:::
+  </TabItem>
+  <TabItem value="alpha" label="Alpha (no labels)">
+
+Attach a USB-C cable from your computer to **LINK** **before** applying power. The Systemcore boots into flash mode. If you plug in USB-C after power-up, it boots normally.
+
+  </TabItem>
+</Tabs>
+
+Source: [SystemcoreTesting, Flash Mode](https://github.com/wpilibsuite/SystemcoreTesting#flash-mode).
 
 ## Step 3: Flash the image
 

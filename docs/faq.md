@@ -18,6 +18,8 @@ The Limelight-built robot controller used in FRC from the 2027 season, replacing
 
 Sales opened 18 November to registered teams: one per team at $550. A second unit comes free in the Kit of Parts, and more units go on sale late 2026 or early 2027. See [pricing and availability](https://community.firstinspires.org/2026-systemcore-pricing-and-availability).
 
+It is sold by [AndyMark](https://andymark.com/products/limelight-systemcore): 2 GB for $450 or 4 GB for $550, one per team. As of December 2026 it is **sold out** there; check the page for restock.
+
 </details>
 
 <details>
@@ -93,7 +95,14 @@ SPI is removed. Use the onboard 400 Hz IMU, CAN or I2C sensors, or third-party I
 <details>
 <summary><b>How do I re-image the Systemcore?</b></summary>
 
-Attach USB-C to LINK before applying power to enter flash mode, then flash with the imaging tool for your OS. Newer images can also be updated from the web dashboard at `robot.local`. See [First boot and imaging](/setup/first-boot-and-imaging).
+Enter flash mode (alpha: attach USB-C to LINK before applying power; beta / production: hold the CONF button while powering on with USB-C connected), then flash with the imaging tool for your OS. Newer images can also be updated from the web dashboard at `robot.local`. See [First boot and imaging](/setup/first-boot-and-imaging).
+
+</details>
+
+<details>
+<summary><b>What is the CONF button?</b></summary>
+
+The config button left of PWR/BRIDGE on beta / production units. Hold it while powering on with USB-C connected to LINK to enter flash mode. See [Ports](/hardware/ports#the-conf-button).
 
 </details>
 

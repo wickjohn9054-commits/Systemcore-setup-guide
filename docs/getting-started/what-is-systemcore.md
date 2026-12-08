@@ -70,3 +70,31 @@ It replaces the NI roboRIO's Zynq (CPU plus FPGA) design with a much faster gene
 ## Buying one
 
 From the [FIRST Wisconsin preview](/reference/wisconsin-preview): sales opened 18 November to registered teams, one per team at $550. A second unit comes free in the Kit of Parts, and more units go on sale late 2026 or early 2027. See [2026 Systemcore pricing and availability](https://community.firstinspires.org/2026-systemcore-pricing-and-availability).
+
+### Where to buy: AndyMark
+
+The Systemcore is sold by **AndyMark** (part am-6000).
+
+👉 **[Buy the Limelight Systemcore on AndyMark](https://andymark.com/products/limelight-systemcore)**
+
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/systemcore-andymark.jpg').default} alt="Production Limelight Systemcore with labelled ports, including CONF" style={{maxWidth:'420px'}} />
+  <figcaption>Production (beta) Limelight Systemcore with port labels. Note the <b>CONF</b> button left of PWR/BRIDGE. Photo: <a href="https://andymark.com/products/limelight-systemcore">AndyMark product page</a>.</figcaption>
+</figure>
+
+| Option | Price (USD) |
+| --- | --- |
+| 2 GB RAM | $450 |
+| 4 GB RAM | $550 |
+
+:::warning Currently sold out
+
+As of December 2026 the AndyMark page shows the Systemcore as **sold out**, with "estimated back in stock" and no date. Purchases are limited to **one per team**. Check the [product page](https://andymark.com/products/limelight-systemcore) for current stock.
+
+:::
+
+:::note 2 GB vs 4 GB
+
+The specifications in this guide (4 GB LPDDR4X) describe the 4 GB unit. AndyMark also lists a 2 GB option.
+
+:::
