@@ -12,6 +12,7 @@ description: Where every image on this site comes from and how it is licensed.
 | Systemcore web dashboard and release page screenshots | [First boot and imaging](/setup/first-boot-and-imaging#updating-an-already-imaged-systemcore-from-the-web-dashboard) | [WPILib documentation: Imaging your Systemcore](https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Alpha and beta Systemcore photos | [What is Systemcore?](/getting-started/what-is-systemcore#photos-of-the-real-unit) | Limelight, via the [wpilibsuite/SystemcoreTesting](https://github.com/wpilibsuite/SystemcoreTesting) page. No reuse license is published; shown by link from Limelight's own servers, with credit |
 | Unboxed alpha Systemcore photo | [Ports](/hardware/ports) | Limelight, via the [wpilibsuite/SystemcoreTesting](https://github.com/wpilibsuite/SystemcoreTesting) page. Shown by link, with credit |
+| Systemcore product photo | [What is Systemcore?](/getting-started/what-is-systemcore#where-to-buy-andymark) | [AndyMark product page](https://andymark.com/products/limelight-systemcore). Shown by link from AndyMark's servers, with credit |
 | Slides 16, 17, 18, 19, 33, 35, 38 | Throughout | [FIRST Wisconsin Systemcore Preview](/reference/wisconsin-preview), presented by Sam Freund, created by Chris Gerth and Cole Hunt |
 | Block diagram, software stack, capacity chart, Kraken bench wiring | Hardware, Kraken test | Schematic drawings made for this guide from the specification data |
 

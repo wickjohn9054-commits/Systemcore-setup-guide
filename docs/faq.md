@@ -18,6 +18,8 @@ The Limelight-built robot controller used in FRC from the 2027 season, replacing
 
 Sales opened 18 November to registered teams: one per team at $550. A second unit comes free in the Kit of Parts, and more units go on sale late 2026 or early 2027. See [pricing and availability](https://community.firstinspires.org/2026-systemcore-pricing-and-availability).
 
+It is sold by [AndyMark](https://andymark.com/products/limelight-systemcore): 2 GB for $450 or 4 GB for $550, one per team. As of December 2026 it is **sold out** there; check the page for restock.
+
 </details>
 
 <details>

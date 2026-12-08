@@ -10,7 +10,7 @@ Gather everything below before you start. Items marked **Required** are needed f
 
 | Component | Status | Notes |
 | --- | --- | --- |
-| Limelight Systemcore | Required | Includes M.2 cover (must remain installed). Alpha units have no port labels |
+| Limelight Systemcore | Required | Sold by [AndyMark](https://andymark.com/products/limelight-systemcore) (2 GB $450, 4 GB $550; sold out as of Dec 2026, one per team). Includes M.2 cover (must remain installed). Alpha units have no port labels |
 | 12 V 18 Ah SLA battery | Required | Legal part numbers are in the FRC Game Manual |
 | 120 A main circuit breaker | Required | Main power switch and protection |
 | Power distribution: CTRE PDP / PDP 2.0, REV PDH or AndyMark AMPD | Required | PDP has a dedicated Systemcore 12 V connector; PDP 2.0 and AMPD have no built-in current logging in Log Viewer |
