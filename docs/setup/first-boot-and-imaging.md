@@ -93,9 +93,42 @@ Tick **Enable SystemCore Mode** on the VH-109 so the Systemcore gets the `10.TE.
 
 :::
 
+### Set your team number and connect the Driver Station
+
+These steps are from the [SystemcoreTesting README](https://github.com/mjansen4857/SystemcoreTesting#accessing-the-web-interface-and-setting-your-team-number).
+
+1. Boot the Systemcore normally and connect over USB-C, Ethernet or Wi-Fi.
+2. Open `http://robot.local` in a browser.
+3. In the configuration tab, enter your team number and click the red **Change Team Number** button.
+
+<figure className="doc-figure">
+  <img src="https://ik.imagekit.io/llimi/controlsystem/teamnumber.png" alt="Systemcore web dashboard team number setting" />
+  <figcaption>Setting the team number in the Systemcore web dashboard. Screenshot: Limelight / WPILib, from the <a href="https://github.com/mjansen4857/SystemcoreTesting">SystemcoreTesting</a> README (fork by mjansen4857 of <a href="https://github.com/wpilibsuite/SystemcoreTesting">wpilibsuite/SystemcoreTesting</a>).</figcaption>
+</figure>
+
+4. Open the Driver Station and set the same team number. It should now connect to the Systemcore.
+
+<figure className="doc-figure">
+  <img src="https://ik.imagekit.io/llimi/controlsystem/dsconnectivity.png" alt="Driver Station showing communications with Systemcore" />
+  <figcaption>The Driver Station connected to a Systemcore. Screenshot: Limelight / WPILib, from the <a href="https://github.com/mjansen4857/SystemcoreTesting">SystemcoreTesting</a> README (fork by mjansen4857 of <a href="https://github.com/wpilibsuite/SystemcoreTesting">wpilibsuite/SystemcoreTesting</a>).</figcaption>
+</figure>
+
 ## Step 6: Build and deploy
 
 In VS Code, create a **WPILib 2027 project** with the correct team number, then build and deploy. See [Programming](/programming/execution-model).
+
+After deploying, the Driver Station should show that robot code is present. You're then ready to enable.
+
+<figure className="doc-figure">
+  <img src="https://ik.imagekit.io/llimi/controlsystem/dscode.png" alt="Driver Station showing robot code present" />
+  <figcaption>The Driver Station after a successful deploy, showing robot code. Screenshot: Limelight / WPILib, from the <a href="https://github.com/mjansen4857/SystemcoreTesting">SystemcoreTesting</a> README (fork by mjansen4857 of <a href="https://github.com/wpilibsuite/SystemcoreTesting">wpilibsuite/SystemcoreTesting</a>).</figcaption>
+</figure>
+
+:::tip Importing existing projects
+
+Once a simple new project works, open your existing robot projects in VS Code. That triggers the importer to create new 2027 projects from them. See [Migration](/programming/migration).
+
+:::
 
 ## Step 7: Verify the LEDs
 
