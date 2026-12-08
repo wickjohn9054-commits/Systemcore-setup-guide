@@ -73,11 +73,13 @@ From the [FIRST Wisconsin preview](/reference/wisconsin-preview): sales opened 1
 
 ### Where to buy: AndyMark
 
-The Systemcore is sold by **AndyMark** (part am-6000): [Limelight Systemcore on AndyMark](https://andymark.com/products/limelight-systemcore).
+The Systemcore is sold by **AndyMark** (part am-6000).
+
+👉 **[Buy the Limelight Systemcore on AndyMark](https://andymark.com/products/limelight-systemcore)**
 
 <figure className="doc-figure">
-  <img src="https://andymark.com/cdn/shop/files/am-6000_2GB_am-6000_4GB_PRFI6xb6wdJzij9KIkdaBA_579x579.jpg?v=1796314763" alt="Limelight Systemcore product photo from AndyMark" style={{maxWidth:'360px'}} />
-  <figcaption>Limelight Systemcore. Photo: <a href="https://andymark.com/products/limelight-systemcore">AndyMark product page</a>.</figcaption>
+  <img src={require('@site/static/img/official/systemcore-andymark.jpg').default} alt="Production Limelight Systemcore with labelled ports, including CONF" style={{maxWidth:'420px'}} />
+  <figcaption>Production (beta) Limelight Systemcore with port labels. Note the <b>CONF</b> button left of PWR/BRIDGE. Photo: <a href="https://andymark.com/products/limelight-systemcore">AndyMark product page</a>.</figcaption>
 </figure>
 
 | Option | Price (USD) |

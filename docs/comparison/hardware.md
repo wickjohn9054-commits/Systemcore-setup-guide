@@ -23,7 +23,7 @@ description: roboRIO 2 vs Systemcore, category by category, and what each differ
 | **Display / LEDs** | Status LEDs | OLED + 3 LEDs | Faster field debugging |
 | **Expansion** | MXP | M.2 PCIe, BRIDGE (Motioncore), USB Expansion Hub | BRIDGE is for Motioncore only |
 | **Input power** | about 7 - 16 V | 5 - 26 V buck-boost | Rides through deeper voltage sag |
-| **Recovery** | Imaging tool over USB/Ethernet | USB-C attached at power-up = flash mode | Different imaging workflow |
+| **Recovery** | Imaging tool over USB/Ethernet | Flash mode: USB-C at power-up (alpha) or hold CONF at power-up (beta / production) | Different imaging workflow |
 
 :::note roboRIO figures
 

@@ -28,7 +28,7 @@ The 3.3 V IO / I2C rail has a **1 A shared** budget and is disabled on fault. Co
 
 ### Systemcore boots into flash mode unexpectedly
 
-A USB-C device was attached to **LINK** at power-up. Unplug LINK and power-cycle. See [Ports](/hardware/ports).
+On an alpha unit, a USB-C device was attached to **LINK** at power-up. On a beta / production unit, the **CONF** button was held at power-up. Unplug LINK, release CONF and power-cycle. See [Ports](/hardware/ports).
 
 ### The OLED screen is blank
 

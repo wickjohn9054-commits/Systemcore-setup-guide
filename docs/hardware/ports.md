@@ -13,10 +13,11 @@ description: Every Systemcore port, its function and its connector.
 
 | Port | Qty | Function | Connector |
 | --- | --- | --- | --- |
+| **CONF** (beta / production units) | 1 | Config button. Hold it while powering on with USB-C connected to LINK to enter flash mode | Recessed push button |
 | **POWER** | 1 | 5 to 26 V input; 18 AWG ferruled | Weidmuller 1825640000 (2-pos screw terminal) |
 | **BRIDGE** | 1 | Power plus CAN over one cable; designed only for Motioncore | Molex Micro-Fit+ 206832-0401 |
 | **CAN BUS 0-4** | 5 | Independent CAN FD buses; H yellow / L green; 120 ohm built in | Weidmuller 1825640000 (22 AWG ferruled) |
-| **LINK** | 1 | USB-C device port (USB 2.0, data only). Attached at boot = flash mode | USB-C |
+| **LINK** | 1 | USB-C device port (USB 2.0, data only). Used for flashing (see the flash-mode note below) | USB-C |
 | **USB 0-3** | 4 | USB 3.0 host: cameras, flash drives, expansion | USB Type-A |
 | **Ethernet** | 1 | Gigabit; FRC radio and programming | RJ45 |
 | **SMART I/O 0-5** | 6 | Digital, PWM, analog-in, addressable LED\*, quadrature\* | Molex SL 171971-0003 (3-pin) |
@@ -26,15 +27,27 @@ description: Every Systemcore port, its function and its connector.
 
 <small>\* In progress or subject to change in the source specification.</small>
 
-:::warning LINK at boot means flash mode
+## The CONF button
 
-If a USB-C device is attached to **LINK** when the Systemcore powers up, it enters **flash mode**. Leave LINK unplugged at boot unless you intend to flash. See [First boot and imaging](/setup/first-boot-and-imaging).
+On beta and production units, a small **CONF** (config) button sits to the left of the **PWR/BRIDGE** connector. Its documented use is entering **flash mode**: hold CONF down while powering the unit with USB-C connected to LINK. Source: [SystemcoreTesting, Flash Mode](https://github.com/wpilibsuite/SystemcoreTesting#flash-mode).
+
+<figure className="doc-figure">
+  <img src={require('@site/static/img/official/systemcore-andymark.jpg').default} alt="Production Systemcore showing the CONF button left of PWR/BRIDGE" style={{maxWidth:'420px'}} />
+  <figcaption>Production Systemcore. CONF is at top left, next to PWR/BRIDGE. Photo: <a href="https://andymark.com/products/limelight-systemcore">AndyMark</a>.</figcaption>
+</figure>
+
+:::warning How to enter flash mode depends on the unit
+
+- **Alpha units:** if USB-C is attached to **LINK** before power is applied, the Systemcore boots into flash mode. Leave LINK unplugged at boot unless you intend to flash.
+- **Beta / production units:** hold the **CONF** button while powering the unit with USB-C connected to LINK.
+
+See [First boot and imaging](/setup/first-boot-and-imaging).
 
 :::
 
 :::warning BRIDGE is for Motioncore only
 
-The BRIDGE port carries power plus CAN over one cable and is designed only for Motioncore. Do not use it for anything else.
+The BRIDGE port (labelled PWR/BRIDGE on production units) carries power plus CAN over one cable and is designed only for Motioncore. Do not use it for anything else.
 
 :::
 

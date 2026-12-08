@@ -57,7 +57,7 @@ In team 1736's alpha test, the onboard IMU drifted about **5 degrees in 2 minute
 | **Ethernet** | 1 Gbps max with autonegotiation; ESD +/- 30 kV |
 | **PCIe M.2** | A+E key, 30 mm modules; PCIe 2.0; 3 A VOUT; must run with M.2 cover installed |
 | **RSL** | 10 V nominal, 100 mA max (Molex SL 171971-0002) |
-| **LINK (USB-C)** | USB 2.0 High-Speed, data only. If a device is attached at boot, the Systemcore enters flash mode |
+| **LINK (USB-C)** | USB 2.0 High-Speed, data only. Alpha: a device attached at boot enters flash mode. Beta / production: hold CONF at power-up |
 | **Wireless** | Dual-band 802.11ac; Bluetooth 5.0 / BLE |
 
 ## Expansion

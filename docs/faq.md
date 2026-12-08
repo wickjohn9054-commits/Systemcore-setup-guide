@@ -95,7 +95,14 @@ SPI is removed. Use the onboard 400 Hz IMU, CAN or I2C sensors, or third-party I
 <details>
 <summary><b>How do I re-image the Systemcore?</b></summary>
 
-Attach USB-C to LINK before applying power to enter flash mode, then flash with the imaging tool for your OS. Newer images can also be updated from the web dashboard at `robot.local`. See [First boot and imaging](/setup/first-boot-and-imaging).
+Enter flash mode (alpha: attach USB-C to LINK before applying power; beta / production: hold the CONF button while powering on with USB-C connected), then flash with the imaging tool for your OS. Newer images can also be updated from the web dashboard at `robot.local`. See [First boot and imaging](/setup/first-boot-and-imaging).
+
+</details>
+
+<details>
+<summary><b>What is the CONF button?</b></summary>
+
+The config button left of PWR/BRIDGE on beta / production units. Hold it while powering on with USB-C connected to LINK to enter flash mode. See [Ports](/hardware/ports#the-conf-button).
 
 </details>
 
