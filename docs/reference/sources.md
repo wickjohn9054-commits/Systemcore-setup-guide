@@ -14,7 +14,7 @@ description: The sources this guide was compiled from.
 | FIRST Wisconsin: Systemcore Introduction video (Sam Freund) | Context: demonstration of how Systemcore connects to FRC robots (description only) |
 | Systemcore Crash Course Workshop (Google Slides) | Linked reference (not readable as text) |
 | CTR Electronics Phoenix 6 and Phoenix Tuner X documentation (v6.docs.ctr-electronics.com) | Kraken X60 test: Tuner X, firmware, CAN IDs, termination |
-| wpilibsuite/SystemcoreTesting alpha repositories | Network defaults, flashing workflow, CAN interface names |
+| wpilibsuite/SystemcoreTesting alpha repositories, including the [mjansen4857 fork](https://github.com/mjansen4857/SystemcoreTesting) | Network defaults, flashing workflow, CAN interface names, CONF button, team number setup, spec and cable PDFs, [resources page](/reference/systemcoretesting) |
 | [FIRST Wisconsin Systemcore Preview slides](/reference/wisconsin-preview) | Slides placed throughout the guide and the preview summary |
 
 Guide compiled 25 November 2026.

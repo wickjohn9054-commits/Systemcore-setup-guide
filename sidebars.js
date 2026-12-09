@@ -90,6 +90,7 @@ const sidebars = {
         'reference/video-library',
         'reference/wisconsin-preview',
         'reference/resources',
+        'reference/systemcoretesting',
         'reference/image-credits',
       ],
     },
