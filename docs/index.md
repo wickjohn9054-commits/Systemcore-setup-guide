@@ -43,7 +43,7 @@ Systemcore hardware and WPILib 2027 are in **alpha**. Items marked **(verify)** 
   <div className="col col--6 margin-bottom--md">
     <div className="card padding--md">
       <h3>🔌 Setting one up?</h3>
-      <p>Go to <Link to="/setup/bill-of-materials">Setup</Link>: parts, software, wiring, then <Link to="/setup/first-boot-and-imaging">first boot and imaging</Link>.</p>
+      <p>Go to <Link to="/setup/bill-of-materials">Setup</Link>: parts, software, wiring, then <Link to="/setup/first-boot-and-imaging">first boot and imaging</Link>. WPILib's official path is <Link to="/setup/zero-to-motion">Zero to Motion</Link>.</p>
     </div>
   </div>
   <div className="col col--6 margin-bottom--md">

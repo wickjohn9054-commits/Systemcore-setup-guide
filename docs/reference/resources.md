@@ -25,6 +25,7 @@ Links from the [FIRST Wisconsin Systemcore Preview](/reference/wisconsin-preview
 
 ## WPILib documentation
 
+- [Zero to Motion](https://docs.wpilib.org/en/stable/docs/zero-to-motion/index.html): the official, stable setup path. See the [summary page](/setup/zero-to-motion).
 - [WPILib docs (2027)](https://docs.wpilib.org/en/latest/)
 - [New for 2027 / changelog](https://docs.wpilib.org/en/latest/docs/yearly-overview/yearly-changelog.html)
 - [OpMode framework](https://docs.wpilib.org/en/latest/docs/software/basic-programming/opmodes.html)
