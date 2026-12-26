@@ -45,6 +45,7 @@ const sidebars = {
       link: {type: 'doc', id: 'setup/bill-of-materials'},
       items: [
         'setup/bill-of-materials',
+        'setup/zero-to-motion',
         'setup/software',
         'setup/wiring',
         'setup/first-boot-and-imaging',

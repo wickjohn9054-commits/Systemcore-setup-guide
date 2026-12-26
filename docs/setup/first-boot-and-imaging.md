@@ -144,7 +144,7 @@ If something is wrong, see [Troubleshooting](/troubleshooting).
 
 ## Updating an already-imaged Systemcore from the web dashboard
 
-Newer images can be updated from the web dashboard at `robot.local` with a `.llupdate` file, without flash mode. The steps below are adapted from the WPILib [Imaging your Systemcore](https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html) page.
+Newer images can be updated from the web dashboard at `robot.local` with a `.llupdate` file, without flash mode. The steps below are adapted from the WPILib [Imaging your Systemcore](https://docs.wpilib.org/en/stable/docs/zero-to-motion/imaging-your-systemcore.html) page.
 
 :::caution Minimum version
 
@@ -158,7 +158,7 @@ Go to the [Systemcore releases page](https://github.com/LimelightVision/systemco
 
 <figure className="doc-figure">
   <img src={require('@site/static/img/official/web-ui/llupdate.png').default} alt="Systemcore release page with the .llupdate download highlighted" />
-  <figcaption>The Systemcore release page. The <code>.llupdate</code> asset is highlighted. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <figcaption>The Systemcore release page. The <code>.llupdate</code> asset is highlighted. Screenshot: <a href="https://docs.wpilib.org/en/stable/docs/zero-to-motion/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
 :::note Alpha or beta unit?
@@ -177,7 +177,7 @@ Click the **settings** (gear) icon in the left bar.
 
 <figure className="doc-figure">
   <img src={require('@site/static/img/official/web-ui/configuretab.png').default} alt="Systemcore web dashboard home page with the settings tab highlighted" />
-  <figcaption>The Systemcore web dashboard home page. The settings tab is highlighted. The top bar shows battery voltage, CPU, RAM and temperature. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <figcaption>The Systemcore web dashboard home page. The settings tab is highlighted. The top bar shows battery voltage, CPU, RAM and temperature. Screenshot: <a href="https://docs.wpilib.org/en/stable/docs/zero-to-motion/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
 ### 4. Flash the update
@@ -186,7 +186,7 @@ Scroll to **OS Update (.llupdate)**, click **Select File**, choose the file you 
 
 <figure className="doc-figure">
   <img src={require('@site/static/img/official/web-ui/findos.png').default} alt="OS Update section of the Systemcore configuration page" />
-  <figcaption>The OS Update section, with the retain options and the active OS release. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <figcaption>The OS Update section, with the retain options and the active OS release. Screenshot: <a href="https://docs.wpilib.org/en/stable/docs/zero-to-motion/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
 ### 5. Confirm it finished
@@ -195,5 +195,5 @@ Over USB you see a success message when it finishes. Over Wi-Fi, reconnect after
 
 <figure className="doc-figure">
   <img src={require('@site/static/img/official/web-ui/rebootfinished.png').default} alt="Finished OS update with every step checked" />
-  <figcaption>A finished OS update: every step has a check mark. Screenshot: <a href="https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-3/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <figcaption>A finished OS update: every step has a check mark. Screenshot: <a href="https://docs.wpilib.org/en/stable/docs/zero-to-motion/imaging-your-systemcore.html">WPILib documentation</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>

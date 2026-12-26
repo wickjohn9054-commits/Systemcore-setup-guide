@@ -6,6 +6,12 @@ description: WPILib 2027, the FIRST Driver Station, vendor libraries, flashing t
 
 # Software Prerequisites
 
+:::tip Official setup path
+
+WPILib's own step-by-step install and imaging instructions are in **[Zero to Motion](https://docs.wpilib.org/en/stable/docs/zero-to-motion/index.html)**. See [WPILib Zero to Motion](/setup/zero-to-motion) for a summary and the versions that must match.
+
+:::
+
 | Item | Requirement / recommendation |
 | --- | --- |
 | **WPILib 2027 installer** | All-in-one: VS Code, JDK 25, C++23 toolchain, GradleRIO (Gradle 9.4.1), WPILib extension |
@@ -32,7 +38,7 @@ description: WPILib 2027, the FIRST Driver Station, vendor libraries, flashing t
 
 ## Install steps
 
-1. Install the **[WPILib 2027 installer](https://github.com/wpilibsuite/allwpilib/releases)** (VS Code, toolchain and simulation GUI).
+1. Install the **[WPILib 2027 installer](https://github.com/wpilibsuite/allwpilib/releases)** (VS Code, toolchain and simulation GUI), following the official [WPILib Installation Guide](https://docs.wpilib.org/en/stable/docs/zero-to-motion/wpilib-setup.html).
 2. Install the **[FIRST Driver Station](https://github.com/wpilibsuite/FirstDriverStation-Public/releases)**, which replaces the NI Game Tools.
 3. Install the flashing tool for your OS, such as the **[Limelight Hardware Manager](https://github.com/wpilibsuite/SystemcoreTesting#tooling)**. See [First boot and imaging](/setup/first-boot-and-imaging).
 4. Install **Phoenix Tuner X** if you use CTRE devices.
